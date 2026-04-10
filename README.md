@@ -48,7 +48,8 @@ Otherwise, it **logs the data into Google Sheets** and posts a **daily summary t
     - Use Slack OAuth2 credentials.
     - Specify channel and message content.
 ### Requirements
-- n8n Cloud or Self-hosted instance.
+- [n8n](https://n8n.partnerlinks.io/om1efg2qgvwi)
+ Cloud or Self-hosted account.
 - Access to Energidataservice API.
 - Gmail account (with n8n OAuth2 integration).
 - Google Sheets account & sheet ID.
